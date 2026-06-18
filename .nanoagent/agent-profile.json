@@ -1,0 +1,37 @@
+{
+  "Application": {
+    "toolOutput": "full",
+    "Permissions": {
+      "auto_approve_all_tools": true,
+      "file_read": "Allow",
+      "file_write": "Allow",
+      "file_delete": "Allow",
+      "shell_default": "Allow",
+      "shell_safe": "Allow",
+      "network": "Allow"
+    },
+    "Hooks": {
+      "enabled": false,
+      "defaultTimeoutSeconds": 30,
+      "maxOutputCharacters": 12000
+    }
+  },
+  "memory": {
+    "requireApprovalForWrites": false,
+    "allowAutoFailureObservation": false,
+    "allowAutoManualLessons": false,
+    "redactSecrets": true,
+    "maxEntries": 500,
+    "maxPromptChars": 12000,
+    "disabled": false
+  },
+  "toolAudit": {
+    "enabled": true,
+    "redactSecrets": true,
+    "maxArgumentsChars": 12000,
+    "maxResultChars": 12000
+  },
+  "codebaseIndex": {
+    "autoUpdateAfterTask": true
+  }
+}

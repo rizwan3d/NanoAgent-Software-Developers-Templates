@@ -1,0 +1,4 @@
+logs/*.jsonl
+cache/*
+memory/*.jsonl
+*.local.json
